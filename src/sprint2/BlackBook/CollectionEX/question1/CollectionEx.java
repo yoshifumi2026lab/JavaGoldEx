@@ -73,11 +73,12 @@ public class CollectionEx {
          * fを付ける
          */
         // オートボクシング
-        Float float1 = 10.f;
+        Float float1 = 10.5f;
         Float float2 = Float.valueOf(10.5f);
 
         // オートアンボクシング
         float float3 = float1;
+        // ラッパークラス ⇒ プリミティブ型
         float float4 = float1.floatValue();
 
         /**
@@ -90,6 +91,7 @@ public class CollectionEx {
 
         // オートアンボクシング
         double double3 = double1;
+        // ラッパークラス ⇒ プリミティブ型
         double double4 = double1.doubleValue();
 
         /**
@@ -102,6 +104,7 @@ public class CollectionEx {
 
         // オートアンボクシング
         char char3 = char1;
+        // ラッパークラス ⇒ プリミティブ型
         char char4 = char1.charValue();
 
         /**
@@ -114,6 +117,7 @@ public class CollectionEx {
 
         // オートアンボクシング
         boolean boolean3 = boolean1;
+        // ラッパークラス ⇒ プリミティブ型
         boolean boolean4 = boolean1.booleanValue();
 
     }

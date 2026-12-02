@@ -13,9 +13,9 @@ public class Sample {
 
         List<Item> list = Arrays.asList(a, b, c);
         list.sort(new ItemNameComparator());
-        //関数型インターフェースでも可能
-        list.sort((o1,o2) ->{
+        // 関数型インターフェースでも可能
+        list.sort((o1, o2) -> {
             return o1.getName().compareTo(o2.getName());
-        })
+        });
     }
 }
