@@ -1,4 +1,4 @@
-package sprint2.BlackBook.Chap4_JavaModuleSystem.question1.src.hello.com.sample;
+package src.hello.com.sample;
 
 /**
  * 
