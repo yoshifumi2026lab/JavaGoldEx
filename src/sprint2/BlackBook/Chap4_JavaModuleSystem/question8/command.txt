@@ -1,0 +1,3 @@
+java --module-path mods --describe-module foo	モジュール情報を表示
+jmod describe foo	JMODファイルのモジュール情報を表示
+jar --describe-module --file=mlib/tool.jar   JARファイルのモジュール情報を表示         
