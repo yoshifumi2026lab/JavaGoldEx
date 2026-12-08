@@ -1,0 +1,20 @@
+PS C:\project\JavaGoldEx\src\sprint2\BlackBook\Chap4_JavaModuleSystem\question14> jdeps .\application\app.jar
+app
+ [file:///C:/project/JavaGoldEx/src/sprint2/BlackBook/Chap4_JavaModuleSystem/question14/./application/app.jar]
+   requires mandated java.base (@21.0.2)
+app -> java.base
+   app                                                -> java.io                                            java.base
+   app                                                -> java.lang                                          java.base
+   app                                                -> java.util                                          java.base
+
+これは通常のJava標準APIへの依存関係。
+
+--jdk-internals を付けて実行すると、JDK内部APIへの依存があれば、その情報が表示される。
+jdeps --jdk-internals .\application\app.jar
+
+
+オプション	表示内容
+-s	モジュール単位の簡潔な依存関係
+-v	クラス単位の詳細な依存関係
+-verbose:class	クラス単位の依存関係
+--jdk-internals	JDK内部APIへの依存
