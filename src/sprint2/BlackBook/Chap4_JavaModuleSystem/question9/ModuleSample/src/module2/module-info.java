@@ -5,6 +5,7 @@
 
 module module2 {
     requires transitive module3;
+    requires java.management;
 
     exports com.sample.service;
 }
