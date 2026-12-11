@@ -3,7 +3,8 @@ package sprint2.BlackBook.Chap06_fileIO.question2;
 import java.io.File;
 
 /**
- * 
+ * listFiles()
+ * ディレクトリ内のファイルやディレクトリの一覧を取得する
  */
 public class Sample {
     public static void main(String[] args) {
