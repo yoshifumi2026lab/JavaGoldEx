@@ -1,0 +1,16 @@
+Javaプログラム	DBを利用する	Sample.java
+JDBC	JavaとDBをつなぐ標準API	java.sql
+JDBCドライバ	DBとの接続・通信を実現	Derby JDBC Driver
+DBMS	データベースを管理する	Apache Derby
+サーバー	接続要求を受け付ける仕組み・プロセス	Derby Network Server
+
+
+インターフェース	Connection	DBとの接続
+インターフェース	Statement	SQLの実行
+インターフェース	PreparedStatement	SQLの実行（パラメータ対応）
+インターフェース	ResultSet	検索結果の取得
+例外クラス	SQLException	DB関連の例外処理
+共通利用クラス	DriverManager	JDBCドライバの管理・DB接続
+共通利用クラス	Types	SQLのデータ型を表す定数
+
+
