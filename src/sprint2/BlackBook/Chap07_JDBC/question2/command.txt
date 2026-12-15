@@ -1,0 +1,4 @@
+ij> connect 'jdbc:derby://localhost:1527/data/Sample;create=true';
+
+
+connect 'jdbc:derby://<サーバーのIPアドレス>:<ポート番号>/データベースの場所
