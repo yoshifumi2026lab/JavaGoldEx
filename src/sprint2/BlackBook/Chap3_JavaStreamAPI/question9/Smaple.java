@@ -5,6 +5,7 @@ import java.util.List;
 /**
  * 
  * Iterable：拡張for文で繰り返し処理できるようにするインターフェース
+ * forEach()を持つ
  * 
  * forEach()：Iterableに定義されたデフォルトメソッド
  * 

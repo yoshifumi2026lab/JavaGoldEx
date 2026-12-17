@@ -5,7 +5,7 @@ import java.util.List;
 
 /**
  * 
- * ollect() は Collector インターフェースを受け取るように設計されている
+ * collect() は Collector インターフェースを受け取るように設計されている
  * <R, A> R collect(Collector<? super T, A, R> collector);
  */
 public class CollectorSample {

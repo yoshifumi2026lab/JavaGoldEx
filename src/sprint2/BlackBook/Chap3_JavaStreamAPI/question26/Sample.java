@@ -18,11 +18,12 @@ public class Sample {
         List<String> list = Arrays.asList("banana", "apple", "orange");
         Stream<String> stream = list.stream();
         Set<Boolean> keys = stream.collect(Collectors.partitioningBy(str -> str.length() > 5)).keySet();
+        keys.forEach(System.out::println);
 
         // Streamは終端操作を1回実行すると再利用できない
         Stream<String> stream2 = list.stream();
         Map<Boolean, List<String>> results = stream2.collect(Collectors.partitioningBy(str -> str.length() > 5));
-        keys.forEach(System.out::println);
+
         results.forEach((key, value) -> System.out.println(key + " = " + value));
     }
 }

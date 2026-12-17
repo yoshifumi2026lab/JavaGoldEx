@@ -10,6 +10,7 @@ package sprint2.BlackBook.Chap01_CollectionEX.question9;
 *
 *   B b = new C();  CのインスタンスをB型の変数で受け取っている。 実際のインスタンスがCだからCへダウンキャストできる
 *   B b = new B();  C c = (C) b; // 実行時エラー実際に生成したインスタンスは new B()
+*   ※子クラスへキャストする時は実際のインスタンスがその子クラスである必要がある
  */
 public class Sample {
     public static void main(String[] args) {

@@ -1,10 +1,8 @@
 package sprint2.BlackBook.Chap3_JavaStreamAPI.question19;
 
-import java.lang.reflect.Array;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Optional;
-import java.util.stream.Stream;
 
 /**
  * 
