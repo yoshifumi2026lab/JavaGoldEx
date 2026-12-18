@@ -5,7 +5,7 @@ public class SyncExample {
 
     private final Object lock = new Object();
 
-    // thisをロックする
+    // thisをロックする (自分自身をロック)
     public void example1() {
         synchronized (this) {
             System.out.println(Thread.currentThread().getName()

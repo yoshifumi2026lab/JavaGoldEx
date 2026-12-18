@@ -12,6 +12,8 @@ import java.util.concurrent.Future;
  * タスク内で例外発生 ExecutionException
  * キャンセル CancellationException
  * 待機中のスレッドが割り込み InterruptedException
+ * 
+ * Future.get() タスクが終了するまで呼び出し元のスレッドが待機
  */
 public class Sample {
     public static void main(String[] args) throws Exception {

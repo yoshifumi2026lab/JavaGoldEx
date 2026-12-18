@@ -11,7 +11,7 @@ import java.util.concurrent.Future;
 /**
  * 
  * Callableインターフェース
- * 処理結果を戻したり、必要に応じて利害をスローできる
+ * 処理結果を戻したり、必要に応じて例外をスローできる
  */
 public class Sample {
     public static void main(String[] args) throws Exception {
@@ -25,6 +25,7 @@ public class Sample {
         };
 
         List<Future<Boolean>> futures = new ArrayList<>();
+
         for (int i = 0; i < 10; i++) {
             futures.add(exec.submit(task));
         }

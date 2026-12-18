@@ -19,6 +19,7 @@ public class Sample {
         ExecutorService exec = Executors.newSingleThreadExecutor();
 
         List<Future<Boolean>> futures = new ArrayList<>();
+
         for (int i = 0; i < 10; i++) {
             futures.add(exec.submit(() -> {
                 if (new Random().nextInt() % 2 != 0) {

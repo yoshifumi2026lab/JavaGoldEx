@@ -3,7 +3,7 @@ package com.sample;
 /**
  * 
  * jar --create --file=mlib/hello.jar --main-class=com.sample.Main -C mods/hello
- * .
+ * .(そのディレクトリ内の全ファイルを対象にする)
  * 
  * --create JARファイルを作成
  * --file 作成するJARファイル名を指定

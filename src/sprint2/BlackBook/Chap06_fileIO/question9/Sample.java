@@ -1,6 +1,5 @@
 package sprint2.BlackBook.Chap06_fileIO.question9;
 
-import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 import java.util.ArrayList;

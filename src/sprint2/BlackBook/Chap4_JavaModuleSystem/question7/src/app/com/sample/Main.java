@@ -14,7 +14,7 @@ import com.example.internal.Secret;
  * java --module-path mods --add-exports lib/com.example.internal=app -m
  * app/com.sample.Main
  * 
- * 
+ * ※重要なのは、コンパイル時と実行時の両方で指定すること
  * 
  */
 public class Main {
